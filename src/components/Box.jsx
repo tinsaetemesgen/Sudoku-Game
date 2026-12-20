@@ -1,7 +1,14 @@
-const Box = () => {
+const Box = ({ value, isSelected }) => {
   return (
-    <div className="flex border border-b-amber-950 w-20 h-20 justify-center">
-     
+    <div
+      className="flex border border-gray-400 w-30 h-30 cursor-pointer justify-center transition hover:bg-amber-50"
+      onClick={() => handleSelection(number)}
+      style={{
+        fontWeight: isSelected ? "bold" : "normal",
+        backgroundColor: isSelected ? "red" : "transparent",
+      }}
+    >
+      <h3 className="self-center font-light leading-none text-7xl">{value}</h3>
     </div>
   );
 };
